@@ -1,0 +1,27 @@
+lattice values <=49: [1, 3, 4, 7, 9, 12, 13, 16, 19, 21, 25, 27, 28, 31, 36, 37, 39, 43, 48, 49]
+example m=10 size=24 distances=10 diameter2=21 OK
+example m=11 size=27 distances=11 diameter2=25 OK
+example m=12 size=27 distances=11 diameter2=25 OK
+example m=13 size=31 distances=13 diameter2=28 OK
+example m=14 size=34 distances=14 diameter2=31 OK
+example m=15 size=37 distances=15 diameter2=36 OK
+example m=16 size=37 distances=15 diameter2=36 OK
+example m=17 size=42 distances=17 diameter2=39 OK
+example m=18 size=45 distances=18 diameter2=43 OK
+example m=19 size=48 distances=19 diameter2=49 OK
+example m=20 size=49 distances=20 diameter2=49 OK
+negative control (moved point) correctly rejected
+negative control (wrong size) correctly rejected
+negative/positive clique controls OK
+python sweep m=10 target=25 palettes=184756 found=0 time=51.5s
+python sweep m=11 target=28 palettes=167960 found=0 time=53.2s
+python sweep m=12 target=28 palettes=125970 found=0 time=46.6s
+python sweep m=13 target=32 palettes=77520 found=0 time=32.3s
+python sweep m=14 target=35 palettes=38760 found=0 time=19.0s
+python sweep m=15 target=38 palettes=15504 found=0 time=8.5s
+python sweep m=16 target=38 palettes=4845 found=0 time=3.3s
+python sweep m=17 target=43 palettes=1140 found=0 time=1.0s
+python sweep m=18 target=46 palettes=190 found=0 time=1.4s
+python sweep m=19 target=49 palettes=20 found=0 time=0.1s
+python sweep m=20 target=50 palettes=1 found=0 time=4.2s
+PASS
